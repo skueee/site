@@ -67,25 +67,73 @@
 		</div>
 	</div>
 	<div class="flex w-full flex-col items-center justify-center gap-5 sm:px-10">
-	    <h1 class="google-sans-flex-title w-full text-4xl">Some 88x31!</h1>
-		<div class="flex w-full flex-wrap items-center justify-center gap-y-3 gap-x-5">
-		    <EightyEightXThirdyOne img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/github.gif']} link="https://github.com/skueee/" />
-			<EightyEightXThirdyOne img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/teto.gif']} link="https://kasaneteto.jp/" />
-			<EightyEightXThirdyOne img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/graphicdesign.gif']} />
-			<EightyEightXThirdyOne img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/anythingbutwindows.gif']} link="https://distrochooser.de/#" />
-			<EightyEightXThirdyOne img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/hackclub.png']} link="https://hackclub.com/" />
-			<EightyEightXThirdyOne img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/besteyes.gif']} />
-			<EightyEightXThirdyOne img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/firefox.gif']} link="https://www.firefox.com/" />
-			<EightyEightXThirdyOne img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/linux.gif']} link="https://github.com/torvalds/linux" />
-			<EightyEightXThirdyOne img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/miku.gif']} />
-			<EightyEightXThirdyOne img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/aseprite.png']} link="https://aseprite.org/" />
-			<EightyEightXThirdyOne img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/svelte.png']} link="https://svelte.dev/" />
-			<EightyEightXThirdyOne img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/ltt.gif']} link="https://www.youtube.com/user/LinusTechTips" />
-			<EightyEightXThirdyOne img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/celeste.png']} link="https://www.celestegame.com/" />
-			<EightyEightXThirdyOne img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/gabe.png']} link="https://store.steampowered.com/" />
-			<EightyEightXThirdyOne img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/nothing.png']} link="https://nothing.tech/" />
-			<EightyEightXThirdyOne img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/osage.png']} link="https://www.youtube.com/watch?v=DeKLpgzh-qQ" />
-			<EightyEightXThirdyOne img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/zed.png']} link="https://zed.dev" />
+		<h1 class="google-sans-flex-title w-full text-4xl">Some 88x31!</h1>
+		<div class="flex w-full flex-wrap items-center justify-center gap-x-5 gap-y-3">
+			<EightyEightXThirdyOne
+				img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/github.gif']}
+				link="https://github.com/skueee/"
+			/>
+			<EightyEightXThirdyOne
+				img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/teto.gif']}
+				link="https://kasaneteto.jp/"
+			/>
+			<EightyEightXThirdyOne
+				img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/graphicdesign.gif']}
+			/>
+			<EightyEightXThirdyOne
+				img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/anythingbutwindows.gif']}
+				link="https://distrochooser.de/#"
+			/>
+			<EightyEightXThirdyOne
+				img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/hackclub.png']}
+				link="https://hackclub.com/"
+			/>
+			<EightyEightXThirdyOne
+				img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/besteyes.gif']}
+			/>
+			<EightyEightXThirdyOne
+				img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/firefox.gif']}
+				link="https://www.firefox.com/"
+			/>
+			<EightyEightXThirdyOne
+				img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/linux.gif']}
+				link="https://github.com/torvalds/linux"
+			/>
+			<EightyEightXThirdyOne
+				img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/miku.gif']}
+			/>
+			<EightyEightXThirdyOne
+				img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/aseprite.png']}
+				link="https://aseprite.org/"
+			/>
+			<EightyEightXThirdyOne
+				img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/svelte.png']}
+				link="https://svelte.dev/"
+			/>
+			<EightyEightXThirdyOne
+				img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/ltt.gif']}
+				link="https://www.youtube.com/user/LinusTechTips"
+			/>
+			<EightyEightXThirdyOne
+				img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/celeste.png']}
+				link="https://www.celestegame.com/"
+			/>
+			<EightyEightXThirdyOne
+				img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/gabe.png']}
+				link="https://store.steampowered.com/"
+			/>
+			<EightyEightXThirdyOne
+				img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/nothing.png']}
+				link="https://nothing.tech/"
+			/>
+			<EightyEightXThirdyOne
+				img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/osage.png']}
+				link="https://www.youtube.com/watch?v=DeKLpgzh-qQ"
+			/>
+			<EightyEightXThirdyOne
+				img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/zed.png']}
+				link="https://zed.dev"
+			/>
 		</div>
 	</div>
 </div>
