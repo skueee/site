@@ -3,5 +3,5 @@
 </script>
 
 <a href={link}>
-    <img src={img} alt={alt} height=31 width=81/>
+    <img src={img} alt={alt} height=31 width=88/>
 </a>
