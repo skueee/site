@@ -1,0 +1,7 @@
+<script>
+	let { img = '', alt = '', link = '#' } = $props();
+</script>
+
+<a href={link}>
+	<img src={img} {alt} height="31" width="88" />
+</a>
