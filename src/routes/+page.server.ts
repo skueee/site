@@ -6,7 +6,7 @@ export async function load({ fetch }) {
 async function getRepos({ fetch }) {
 	const username: string = 'skueee';
 
-	const response = await fetch(`https://api.github.com/users/${username}/repos?per_page=100`);
+	const response = await fetch(`https://api.github.com/users/${username}/repos?per_page=100&type=sources`);
 
 	if (!response.ok) {
 		throw new Error(`Failed to fetch repositories from GitHub: ${response.status}`);
