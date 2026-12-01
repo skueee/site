@@ -68,7 +68,7 @@
 	</div>
 	<div class="flex w-full flex-col items-center justify-center gap-5 sm:px-10">
 		<h1 class="google-sans-flex-title w-full text-4xl">Some 88x31!</h1>
-		<div class="flex w-full flex-wrap items-center justify-center gap-x-5 gap-y-3">
+		<div class="flex w-full flex-wrap items-center justify-center gap-x-3 gap-y-3">
 			<EightyEightXThirdyOne
 				img={buttons['/src/lib/assets/images/EightyEightXThirdyOne/github.gif']}
 				link="https://github.com/skueee/"
