@@ -52,7 +52,7 @@
 			rel="noopener noreferer"
 			target="_blank"
 			href="https://github.com/skueee?tab=repositories"
-			class="google-sans-flex-wide">See all →</a
+			class="google-sans-flex-wide text-xl">See all →</a
 		>
 	</div>
 	<div class="flex w-full flex-col items-center justify-center gap-5 sm:px-10">
