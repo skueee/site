@@ -11,8 +11,8 @@
 	let { data } = $props();
 </script>
 
-<div class="flex flex-col items-center justify-start gap-10">
-	<div class="flex flex-col items-center justify-center gap-5">
+<div class="flex w-full min-w-0 flex-col items-center justify-center gap-5 sm:px-10">
+	<div class="flex w-full min-w-0 flex-col items-center justify-center gap-5">
 		<div class="flex flex-col items-center justify-center gap-0.5">
 			<div class="flex flex-col items-center justify-center">
 				<p class="google-sans-flex-regular -mb-4 text-3xl">Hi, I'm</p>
@@ -25,12 +25,12 @@
 				<SocialPill text="Email" link="mailto:me@skue.dev" />
 			</div>
 		</div>
-		<p class="google-sans-flex-bold-round w-full text-start text-xl">
+		<p class="google-sans-flex-bold-round w-full min-w-0 whitespace-normal break-words text-start text-lg md:text-xl">
 			Heya, I'm skue (my real name is Robin, with a French pronounciation pls), a Belgian teen that
 			codes for fun! I really like to solve random problems that I don't even have, and to
 			experiment with things.
 		</p>
-		<p class="google-sans-flex-bold-round w-full text-start text-xl">
+		<p class="google-sans-flex-bold-round w-full min-w-0 text-start text-lg md:text-xl">
 			I also sometimes try 3d modeling, music making and all that kind of stuff in my free time, but
 			I'm not great at it. I just like to learn :)
 		</p>
