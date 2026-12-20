@@ -1,5 +1,6 @@
 <script>
 	import SEO from '#lib/components/SEO.svelte';
+	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
 
 	let { data } = $props();
@@ -31,7 +32,7 @@
 	</div>
 
 	<p class="p-summary hidden">{data.meta.snippet}</p>
-	<a class="u-url hidden" href={target} />
+	<a class="u-url hidden" href={resolve(target)} />
 	<a rel="author" class="p-author h-card hidden" href="https://skue.dev/">skue</a>
 
 	<hr class="py-3" />

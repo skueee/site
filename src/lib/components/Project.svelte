@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
+
 	interface Props {
 		name?: string;
 		description?: string;
@@ -23,7 +25,7 @@
 		{#each urls as url (url.name)}
 			<a
 				class="google-sans-flex-bold flex max-w-full flex-1 basis-32 items-center justify-center rounded-lg bg-white px-3 py-2 text-center text-xl break-words text-black transition-[border-radius,padding] duration-300 ease-out hover:rounded-3xl hover:px-5 sm:text-2xl"
-				href={url.href}
+				href={resolve(url.href)}
 			>
 				{url.name}
 			</a>

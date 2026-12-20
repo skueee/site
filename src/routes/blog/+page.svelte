@@ -1,5 +1,6 @@
 <script>
 	import SEO from '#lib/components/SEO.svelte';
+	import { resolve } from '$app/paths';
 
 	let { data } = $props();
 </script>
@@ -13,7 +14,7 @@
 		<a
 			rel="noopener noreferer"
 			target="_blank"
-			href="/rss.xml"
+			href={resolve('/rss.xml')}
 			class="google-sans-flex-regular text-xl hover:underline">&lt;RSS feed /&gt;</a
 		>
 	</div>
@@ -22,7 +23,7 @@
 			<li
 				class="w-full rounded-2xl border-2 p-3 transition-all duration-300 ease-out hover:bg-white hover:text-black"
 			>
-				<a class="flex flex-row items-center justify-between" href="/blog/{post.slug}">
+				<a class="flex flex-row items-center justify-between" href={resolve('/blog/{post.slug}')}>
 					<div>
 						<h1 class="google-sans-flex-bold text-3xl">{post.title}</h1>
 						<p class="google-sans-flex-regular text-xl">{post.snippet}</p>

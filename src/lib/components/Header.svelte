@@ -1,5 +1,6 @@
 <script>
 	import { page } from '$app/state';
+	import { resolve } from '$app/paths';
 
 	const links = [
 		{ href: '/', label: 'Home' },
@@ -19,7 +20,7 @@
 	<div class="flex flex-row gap-5 py-5 md:gap-10">
 		{#each links as { href, label } (href)}
 			<a
-				{href}
+				href={resolve(href)}
 				class="text-2xl sm:text-3xl {isActive(href)
 					? 'google-sans-flex-bold-extra-round'
 					: 'google-sans-flex-bold-round'}">{label}</a
