@@ -3,6 +3,7 @@ import { getPosts } from '#lib/posts';
 export const prerender = true;
 
 export async function GET({ setHeaders }) {
+	// eslint-disable-line
 	const website = 'https://skue.dev';
 
 	const staticPages = ['', '/blog', '/guestbook', '/corners', '/rss.xml'];
