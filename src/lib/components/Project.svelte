@@ -1,32 +1,32 @@
 <script lang="ts">
-  interface Props {
-	name?: string;
-	description?: string;
-	languages?: string;
-	urls?: { name: string; href: string }[];
-  }
+	interface Props {
+		name?: string;
+		description?: string;
+		languages?: string;
+		urls?: { name: string; href: string }[];
+	}
 
-  let {
-	name = '',
-	description = '',
-	languages = '',
-	urls = []
-  }: Props = $props();
+	let { name = '', description = '', languages = '', urls = [] }: Props = $props();
 </script>
 
-<div class="justify-center border-2 px-4 py-3 flex flex-col gap-3 rounded-2xl hover:rounded-3xl transition-[border-radius] duration-300 ease-in max-w-full lg:max-w-sm overflow-hidden">
-    <div class="flex flex-col gap-1 min-w-0">
-        <h2 class="google-sans-flex-bold-extra text-3xl break-words">{name}</h2>
-        <div class="flex flex-col gap-0.5 min-w-0">
-            <p class="text-xl google-sans-flex-bold break-words">{description}</p>
-            <p class="text-sm google-sans-flex-regular break-words">{languages}</p>
-        </div>
-    </div>
-    <div class="flex flex-row flex-wrap w-full justify-center gap-2 min-w-0">
-        {#each urls as url (url.name)}
-            <a class="flex justify-center items-center transition-[border-radius,padding] duration-300 ease-out bg-white text-black flex-1 basis-32 max-w-full google-sans-flex-bold text-center py-2 px-3 text-xl sm:text-2xl rounded-lg hover:rounded-3xl hover:px-5 break-words" href={url.href} >
-                {url.name}
-            </a>
-        {/each}
-    </div>
+<div
+	class="flex max-w-full flex-col justify-center gap-3 overflow-hidden rounded-2xl border-2 px-4 py-3 transition-[border-radius] duration-300 ease-in hover:rounded-3xl lg:max-w-sm"
+>
+	<div class="flex min-w-0 flex-col gap-1">
+		<h2 class="google-sans-flex-bold-extra text-3xl break-words">{name}</h2>
+		<div class="flex min-w-0 flex-col gap-0.5">
+			<p class="google-sans-flex-bold text-xl break-words">{description}</p>
+			<p class="google-sans-flex-regular text-sm break-words">{languages}</p>
+		</div>
+	</div>
+	<div class="flex w-full min-w-0 flex-row flex-wrap justify-center gap-2">
+		{#each urls as url (url.name)}
+			<a
+				class="google-sans-flex-bold flex max-w-full flex-1 basis-32 items-center justify-center rounded-lg bg-white px-3 py-2 text-center text-xl break-words text-black transition-[border-radius,padding] duration-300 ease-out hover:rounded-3xl hover:px-5 sm:text-2xl"
+				href={url.href}
+			>
+				{url.name}
+			</a>
+		{/each}
+	</div>
 </div>

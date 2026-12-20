@@ -25,7 +25,9 @@
 				<SocialPill text="Email" link="mailto:me@skue.dev" />
 			</div>
 		</div>
-		<p class="google-sans-flex-bold-round w-full min-w-0 whitespace-normal break-words text-start text-lg md:text-xl">
+		<p
+			class="google-sans-flex-bold-round w-full min-w-0 text-start text-lg break-words whitespace-normal md:text-xl"
+		>
 			Heya, I'm skue (my real name is Robin, with a French pronounciation pls), a Belgian teen that
 			codes for fun! I really like to solve random problems that I don't even have, and to
 			experiment with things.
